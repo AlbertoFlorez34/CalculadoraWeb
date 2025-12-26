@@ -1,0 +1,19 @@
+﻿@page
+@model IndexModel
+
+<h2>Calculadora simple</h2>
+
+<form method="post">
+    <input type="number" name="Numero1" required />
+    <input type="number" name="Numero2" required />
+
+    <br /><br />
+
+    <button type="submit" name="Operacion" value="sumar">Sumar</button>
+    <button type="submit" name="Operacion" value="restar">Restar</button>
+</form>
+
+@if (Model.Resultado != null)
+{
+    <h3>Resultado: @Model.Resultado</h3>
+}
